@@ -1,0 +1,4 @@
+# In your root .gitignore
+echo ".env" >> .gitignore
+echo "server/.env" >> .gitignore
+echo "client/.env" >> .gitignore
