@@ -7,11 +7,9 @@ REST API architecture.
 Input validation and error handling.
 Responsive and simple user interface.
 
-🛠️ Tech Stack
-Frontend : React, CSS
-Backend : Node.js, Express.js
-Database : PostgreSQL
+🛠️ Additional Tech Stack
 Tools & Utilities : REST APIs, AXios, CORS
+Deployed : Vercel (Link : #Deployedwebsitelink)
 
 📜 License
 This project is intended for learning and educational purposes. Feel free to fork, modify, and build upon it.
